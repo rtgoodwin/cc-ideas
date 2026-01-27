@@ -1,0 +1,11 @@
+id = "texty"
+name = "Texty"
+description = "Text manipulation utilities. Starts with a /dedup slash command to remove duplicate lines."
+version = "0.1.0"
+schema_version = 1
+authors = ["rtgoodwin"]
+repository = "https://github.com/rtgoodwin/cc-ideas"
+
+[slash_commands.dedup]
+description = "Remove duplicate lines from the provided text and return the unique lines"
+requires_argument = true
