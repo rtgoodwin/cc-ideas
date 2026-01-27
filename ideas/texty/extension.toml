@@ -1,0 +1,11 @@
+id = "texty"
+name = "Texty"
+description = "Text utilities for Zed — remove duplicate lines and copy results to clipboard."
+version = "0.1.0"
+schema_version = 1
+authors = ["rtgoodwin"]
+repository = "https://github.com/rtgoodwin/cc-ideas"
+
+[slash_commands.dedup]
+description = "Remove duplicate lines from the provided text"
+requires_argument = true
