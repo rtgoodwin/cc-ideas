@@ -1,0 +1,14 @@
+[
+  {
+    "label": "texty: Remove duplicate lines (current file)",
+    "command": "texty",
+    "args": [],
+    "use_new_terminal": false,
+    "reveal": "always",
+    "hide": "on_success",
+    "shell": {
+      "program": "bash",
+      "args": ["-c", "texty < \"$ZED_FILE\" | tee /tmp/texty-out.txt && mv /tmp/texty-out.txt \"$ZED_FILE\""]
+    }
+  }
+]
